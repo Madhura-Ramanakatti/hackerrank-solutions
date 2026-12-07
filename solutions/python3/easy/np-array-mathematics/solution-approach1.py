@@ -6,7 +6,7 @@
 # Platform    HackerRank
 # Language    python3
 # Status      Accepted
-# Submitted   2026-12-07, 09:06 p.m.
+# Submitted   2026-12-07, 09:07 p.m.
 # ──────────────────────────────────────────────────
 
 import numpy as np
